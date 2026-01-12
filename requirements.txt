@@ -1,0 +1,14 @@
+# Microsoft Agent Framework - Demo Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Agent Framework package (pre-release version)
+agent-framework
+
+# Azure authentication and identity
+azure-identity>=1.15.0
+
+# Additional helpful packages for development
+python-dotenv>=1.0.0
+
+# Optional: For enhanced async support
+aiohttp>=3.9.0
